@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadoras · NodoHub</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600&display=swap">
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+<body data-raiz="../">
+  <header id="cabecera"></header>
+  <main>
+    <p><a href="index.html">← Volver a herramientas</a></p>
+    <h1>Calculadoras</h1>
+    <p>Colores, ley de Ohm y resistencia para LED.</p>
+    <div class="rejilla ancha">
+      <section class="tarjeta formulario" id="colores">
+        <h3>Código de colores (4 bandas)</h3>
+        <div class="resistor" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <label>Banda 1<select id="b1"></select></label>
+        <label>Banda 2<select id="b2"></select></label>
+        <label>Multiplicador<select id="b3"></select></label>
+        <label>Tolerancia<select id="b4"></select></label>
+        <output id="r-colores" class="salida"></output>
+      </section>
+      <section class="tarjeta formulario" id="ohm">
+        <h3>Ley de Ohm</h3>
+        <p>Llena solo dos datos.</p>
+        <label>Voltaje (V)<input id="v" type="text" inputmode="decimal" value=""></label>
+        <label>Corriente (A)<input id="i" type="text" inputmode="decimal" value=""></label>
+        <label>Resistencia (Ω)<input id="r" type="text" inputmode="decimal" value=""></label>
+        <output id="r-ohm" class="salida" aria-live="polite"></output>
+      </section>
+      <section class="tarjeta formulario" id="led">
+        <h3>Resistencia para LED</h3>
+        <p>Para un solo LED.</p>
+        <label>Voltaje de la fuente (V)<input id="vs" type="text" inputmode="decimal" value="9"></label>
+        <label>Voltaje del LED (V)<input id="vf" type="text" inputmode="decimal" value="2"></label>
+        <label>Corriente deseada (mA)<input id="ma" type="text" inputmode="decimal" value="15"></label>
+        <output id="r-led" class="salida" aria-live="polite"></output>
+      </section>
+    </div>
+    <p>Son cálculos de apoyo: revisa la hoja de datos de tus componentes.</p>
+  </main>
+  <footer id="pie"></footer>
+  <script src="../assets/js/comun/menu.js"></script>
+  <script src="../assets/js/paginas/calculadoras.js"></script>
+</body>
+</html>
